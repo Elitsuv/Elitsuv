@@ -1,43 +1,17 @@
-<div align="left">
+### Elitsuv
 
+I learn by building — most of what I know came from picking a real problem and shipping something for it, not from courses. I'm drawn to developer tools and ML: the kind of work where you can feel whether something is actually solid or just looks like it.
 
-<img 
-  src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=22&duration=4200&pause=2200&color=9CA3AF&center=false&vCenter=false&width=460&lines=Training+one+model+well%2C+not+ten+badly;Reading+slowly%2C+on+purpose;" 
-  alt="Typing"
-/>
+I'd rather finish one thing that holds up than start ten that don't. :P
 
+**[Aestra](https://github.com/elitsuv/aestra)** — [Docs](https://elitsuv.github.io/aestra/)
 
-<table>
-<tr>
-<td valign="top" width="55%">
+A deterministic execution sandbox and competitive-programming judge, built to enforce hardware-level CPU and memory limits with microsecond accuracy. The core is a low-overhead Rust engine using POSIX primitives (`fork`, `execve`, `setrlimit`) with `wait4` kernel telemetry, backed by a zero-config subprocess fallback for platforms without it.
 
-**About**
+**[CYLA](https://github.com/Elitsuv/Cyla)** — [Blog](https://suvro.vercel.app/blog?id=cyla-v2)
 
-Curious about machine learning — trying to make computers slightly less confused.
+A self-organizing, adaptive list — a small model that learns to resurface items by usefulness rather than relying on fixed sort order, aimed at the kind of unstructured working lists AI engineers accumulate. The blog above covers the approach and the reasoning behind it.
 
-I'd rather understand one model deeply than skim ten. No rush, no shortcuts.
+**Elsewhere**
 
-</td>
-<td valign="top" width="45%">
-
-**Stack**
-
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python"/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white" alt="NumPy"/>
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white" alt="PyTorch"/>
-
-</td>
-</tr>
-</table>
-
-<br/>
-
-### Contribution Activity
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=elitsuv&theme=github-compact&bg_color=0D1117&color=9CA3AF&line=60A5FA&point=E5E7EB&area=true&hide_border=true" alt="contribution graph" width="100%"/>
-
-<br/>
-
-<sub>yea!! Better Call Suvro</sub>
-
-</div>
+[X](https://x.com/elitsuv) · [Hi There](https://suvro.vercel.app)
