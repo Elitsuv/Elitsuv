@@ -1,8 +1,5 @@
 ### Elitsuv
-
-I learn by building — most of what I know came from picking a real problem and shipping something for it, not from courses. I'm drawn to developer tools and ML: the kind of work where you can feel whether something is actually solid or just looks like it.
-
-I'd rather finish one thing that holds up than start ten that don't. :P
+I learn by building — most of what I know came from picking a real problem and shipping something for it, not from courses. I'm drawn to developer tools and ML: the kind of work where you can feel whether something is actually solid or just looks like it. :P
 
 **[Aestra](https://github.com/elitsuv/aestra)** — [Docs](https://elitsuv.github.io/aestra/)
 
