@@ -1,18 +1,18 @@
-### Elitsuv
-I learn by building - most of what I know came from picking a real problem and shipping something for it, not from courses. I'm drawn to developer tools and ML: the kind of work where you can feel whether something is actually solid or just looks like it. :P
+18, India. I build developer tools and some ML picking real problems and shipping things for them rather than learning from courses. I'm drawn to engineering where you can immediately tell whether something is actually solid or just looks like it.
 
-**[Aestra](https://github.com/elitsuv/aestra)** - [Docs](https://elitsuv.github.io/aestra/)
 
-A deterministic execution sandbox and competitive-programming judge, built to enforce hardware-level CPU and memory limits with microsecond accuracy.
 
-**[Oxtan](https://github.com/elitsuv/Oxtan)**
+| Project | Domain | Summary | Links |
+| :--- | :--- | :--- | :--- |
+| **Aestra** | Systems / Sandboxing | Deterministic execution sandbox, local judge, concurrent fuzzer, and test-case minimizer | [repo](https://github.com/Elitsuv/aestra) · [docs](https://elitsuv.github.io/aestra/) |
+| **CYLA** | Applied ML / Tools | Self-organizing adaptive list ranked by a small usefulness model | [repo](https://github.com) · [writeup](https://suvro.vercel.app/blog?id=cyla-v2) |
+| **Oxtan** | Developer CLI / DB | MySQL wrapper with built-in commands to cut query and setup boilerplate | [repo](https://github.com/Elitsuv/Oxtan) |
 
-An wrapper based on MySql to remove all the boilerplate codes and make your database workflow faster with inbuilt commands.
 
-**[CYLA](https://github.com/Elitsuv/Cyla)** - [Blog](https://suvro.vercel.app/blog?id=cyla-v2)
+### what more?
 
-A self-organizing, adaptive list — a small model that learns to resurface items by usefulness rather than relying on fixed sort order, aimed at the kind of unstructured working lists AI engineers accumulate. The blog above covers the approach and the reasoning behind it.
+I write about software design, ML systems, and why minor implementation details matter on the basis of what i learn from the projects and find on social
 
-**Elsewhere**
+---
 
-[X](https://x.com/elitsuv) · [Hi There](https://suvro.vercel.app)
+[Hey there](https://suvro.vercel.app) · [X](https://x.com/elitsuv)
